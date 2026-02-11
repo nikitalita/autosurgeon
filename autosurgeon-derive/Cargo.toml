@@ -21,3 +21,6 @@ thiserror = "1.0.37"
 automerge = { workspace = true }
 automerge-test = { workspace = true }
 autosurgeon = { path = "../autosurgeon" }
+lexical = { version = "7.0.5", features = ["format"] }
+num-traits = "0.2.15"
+base64 = "0.22"

@@ -12,3 +12,12 @@ license = "MIT"
 [workspace.dependencies]
 automerge = "0.7.0"
 automerge-test = "0.6.0"
+
+# release_debug profile
+[profile.release_debug]
+inherits = "release"
+opt-level = 0
+debug = true
+lto = false
+panic = "abort"
+codegen-units = 1
